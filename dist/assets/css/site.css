@@ -278,3 +278,12 @@ section.container:not(.hero) { padding-top: 56px; padding-bottom: 64px; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+
+.footer-inner { grid-template-columns: 1fr auto; align-items: start; }
+.footer-contact { display: grid; gap: 9px; justify-items: start; }
+.footer-contact p { grid-column: auto; grid-row: auto; }
+.footer-social { order: initial; width: auto; margin: 0; padding: 0; border: 0; }
+.footer-kuet { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.footer-kuet img { display: block; width: 72px; height: 82px; object-fit: contain; }
+.footer-kuet .back-top { grid-column: auto; grid-row: auto; white-space: nowrap; }
+.footer-inner small { grid-row: auto; }
